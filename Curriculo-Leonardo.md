@@ -12,5 +12,5 @@ Idiomas:
 * Inglês(avançado);
 * Espanhol(básico); 
 
-Interesse na área de Análise de Dados e Ciência de Dados.
+Interesses: Análise de Dados, Ciência de Dados, Desenvolvimento de Jogos, entre outros.
 
