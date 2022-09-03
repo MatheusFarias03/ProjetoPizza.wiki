@@ -15,6 +15,8 @@ Interesses: Data Science, Mobile, Artificial Intelligence, Game Dev.
 
 Linkedin: https://www.linkedin.com/in/matheus-farias-847369234/
 
+
+
 # Leonardo Pinheiro de Souza 
 
 19 anos, cursando o 4º semestre de Ciência da Computalção na Universidade Presbiteriana Mackenzie. 
