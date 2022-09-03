@@ -1,0 +1,1 @@
+Matheus Farias de Oliveira Matsumoto, 22 anos, estudante do 4º semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Possui conhecimento de Python, C, C++ e Swift. Lingua nativa: Português; Fluente: Inglês; Básico: Espanhol.
