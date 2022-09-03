@@ -1,1 +1,1 @@
-Welcome to the ProjetoPizza wiki!
+Como tema do projeto decidimos fazer a parte do sistema de entrega de uma pizzaria, nosso caso de uso então deverá iniciar com a pizzaria recebendo o pedido do cliente, preparar o pedido e por fim entregá-lo, atualizando o cliente sempre que o mesmo quiser acompanhar o pedido.
