@@ -6,7 +6,7 @@ Possui conhecimento em:
 * C/C++; 
 * Swift. 
 
-Linguas:
+Idiomas:
 * Lingua nativa: Português; 
 * Fluente: Inglês; 
 * Básico: Espanhol. 
