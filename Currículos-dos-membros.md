@@ -26,12 +26,12 @@ LinkedIn: https://www.linkedin.com/in/leonardo-pinheiro-de-souza-56a178218
 Conhecimento em:
 * Python;
 *  C/C++;
-*  Swift(básico); 
+*  Swift (básico); 
 
 Idiomas:
-* Portugês(nativo); 
-* Inglês(avançado);
-* Espanhol(básico); 
+* Portugês (nativo); 
+* Inglês (avançado);
+* Espanhol (básico); 
 
 Interesses: Análise de Dados, Ciência de Dados, Desenvolvimento de Jogos, entre outros.
 
