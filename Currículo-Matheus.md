@@ -12,3 +12,5 @@ Linguas:
 * Básico: Espanhol. 
 
 Interesses: Data Science, Mobile, Artificial Intelligence, Game Dev.
+
+Linkedin: https://www.linkedin.com/in/matheus-farias-847369234/
