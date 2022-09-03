@@ -1,4 +1,6 @@
-Leonardo Pinheiro de Souza, 19 anos, cursando o 4º semestre de Ciência da Computalção na Universidade Presbiteriana Mackenzie. 
+#Leonardo Pinheiro de Souza 
+
+19 anos, cursando o 4º semestre de Ciência da Computalção na Universidade Presbiteriana Mackenzie. 
 
 LinkedIn: https://www.linkedin.com/in/leonardo-pinheiro-de-souza-56a178218
 
