@@ -1,7 +1,7 @@
 # Leonardo Pinheiro de Souza
 
-Caso de uso: Acompanhar pedido
+![Acompanhar Pedido](https://raw.githubusercontent.com/MatheusFarias03/ProjetoPizza/main/CasoDeUso-AP.jpg)
 
 # Matheus Farias de Oliveira Matsumoto
 
-Caso de uso : Entregar pedido
+![Entregar Pedido](https://raw.githubusercontent.com/MatheusFarias03/ProjetoPizza/main/CasoDeUso-EP.jpg)
