@@ -4,4 +4,4 @@
 
 # Matheus Farias de Oliveira Matsumoto
 
-![Entregar Pedido](https://raw.githubusercontent.com/MatheusFarias03/ProjetoPizza/main/CasoDeUso-EP.jpg)
+![Entregar Pedido](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/CasoDeUsoEntregarPedido(1).jpg)
