@@ -28,19 +28,19 @@ _**Pagamento**_
 * metodoPagamento - forma como o cliente irá realizar o pagamento;
 
 _**Pizzaria**_
-* id - identificador para a pizzaria;
-* telefone - telefone da pizzaria;
-* endereço - endereço da pizzaria (de onde o entregador sairá com os pedidos);
+* **id** - identificador para a pizzaria;
+* **telefone** - telefone da pizzaria;
+* **endereço** - endereço da pizzaria (de onde o entregador sairá com os pedidos);
 
 _**Entregador**_
-* id - identificador para o entregador;
-* idCliente - identifica um cliente específico para ter informações sobre onde o pedido deve ser entregue;
-* idPedido - identifica um pedido específico, que será entregue para o cliente que possui idCliente;
+* **id** - identificador para o entregador;
+* **idCliente** - identifica um cliente específico para ter informações sobre onde o pedido deve ser entregue;
+* **idPedido** - identifica um pedido específico, que será entregue para o cliente que possui idCliente;
 
 _**Sistema**_ 
-* idCliente - identifica um cliente específico;
-* idPizzaria - identifica a pizzaria que faz parte;
-* idEntregador - identifica um entregador específico;
+* **idCliente** - identifica um cliente específico;
+* **idPizzaria** - identifica a pizzaria que faz parte;
+* **idEntregador** - identifica um entregador específico;
 
 
 
