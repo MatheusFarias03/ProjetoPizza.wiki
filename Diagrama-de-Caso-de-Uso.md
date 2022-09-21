@@ -1,1 +1,1 @@
-![Diagrama de Caso de Uso](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/CasosDeUsoAtualizado.png)
+![Diagrama de Caso de Uso](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/CasosDeUsoAtualizadoFinal.png)
