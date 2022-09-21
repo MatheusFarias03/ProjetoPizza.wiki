@@ -36,5 +36,36 @@ Ponto de Extensão | Não há
 </html>
 
 # Matheus Farias de Oliveira Matsumoto
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1f0e77a1-7fff-a2b4-424e-52d6a0d1aa06"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-![Entregar Pedido](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/CasoDeUsoEntregarPedido(1).jpg)
+Elementos de Formulário | Descrição
+-- | --
+Nome | Entregar Pedido
+Ator(es) | Entregador (principal), Cliente (secundário)
+Sumário | A pizza é enviada ao entregador e é informado ao sistema que a pizza está a caminho, sendo esse processo completado com o recebimento da pizza pelo cliente e a confirmação da entrega tanto pelo entregador quanto pelo cliente.
+Pré-Condição | O pedido deve ser previamente preparado pela pizzaria e entregue ao entregador, estado do sistema passa a ser “Pedido a caminho”
+Pós-Condição | Entregador deve entregar o pedido ao cliente e tanto o cliente quanto o entregador devem confirmar a entrega no sistema.
+Fluxo de Eventos | 1. Enquanto a pizza não for entregue, o sistema atualiza as informações sobre a localização do entregador e quanto tempo resta para que a pizza chegue ao seu destino.
+-| 2. Quando a pizza chegar ao destino, o sistema informa ao cliente que ela chegou no endereço solicitado e está esperando que o cliente a receba.
+-| 3. Uma mensagem de confirmação de entrega é mostrada para o cliente e para o entregador.
+-| 4. Tanto o entregador quanto o cliente confirmam para o sistema que a pizza foi entregue. 
+-| 5. Por fim, o sistema atualiza o estado do pedido para “Pedido entregue”.
+Fluxo de Eventos Alternativo | 2. Pizza não chegou ao destino em menos de 1 hora
+-| 2.1 O sistema informa ao cliente e à pizzaria o tempo decorrido e pergunta ao cliente se deseja cancelar a entrega.
+-| 2.2.1 Cliente deseja cancelar a entrega
+-| 2.2.1.1 O sistema informa à pizzaria e ao próprio cliente que a entrega foi cancelada e efetuará um reembolso ao cliente se o pagamento tiver sido realizado;
+-| 2.2.1.2 Sistema cancela o pedido e atualiza o estado do pedido para “Pedido cancelado”.
+-| 2.2.2 Cliente opta por esperar a entrega
+-| 2.2.2.1 Sistema segue para o passo 3
+-| 4. Uma das partes não confirmou a entrega da pizza.
+-| 4.1 Sistema verifica qual usuário não confirmou a entrega.
+-| 4.2. A parte que não confirmou recebe uma notificação que o pedido foi entregue, pedindo novamente a confirmação. 
+-| 4.3 Se há uma resposta de que a pizza não foi entregue, o sistema encaminha o contato da pizzaria a parte que não confirmou, para que esta contate o suporte.
+Ponto de Inclusão | Não há
+Ponto de Extensão | Não há
+
+</div></b><!--EndFragment-->
+</body>
+</html>
