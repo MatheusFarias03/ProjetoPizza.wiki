@@ -26,7 +26,7 @@ Fluxo de Eventos Alternativo | 6. Dados inválidos ou não informados pelo clie
 -| 7.1 Sistema evidencia a marcação do cliente e solicita para que ele selecione uma opção válida
 -| 7.2 Sistema volta novamente para o passo 7
 -| 8. Para o caso do pagamento ser juntamente da entrega
--| 8.1 Sistema adiciona o estado “Aguardando Pagamento” ao pedido
+-| 8.1 Sistema adiciona o estado “Aguardando Pagamento” ao pedido que indica que o entregador deverá receber o pagamento no momento da entrega
 -| 8.2 Sistema segue para o passo 9
 Ponto de Inclusão | Não há
 Ponto de Extensão | Não há
