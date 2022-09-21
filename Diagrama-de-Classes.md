@@ -2,45 +2,16 @@
 
 # Dicionário do Diagrama de Classes:
 
-_**Cliente**_
-* **id** - identificação do cliente;
-* **nome** - nome do cliente;
-* **telefone** - telefone do cliente;
-* **email** - email do cliente;
-* **endereço** - endereço do cliente (onde a pizza será entregue);
+* **Cliente**: A classe Cliente possui todas as informações pessoais que o cliente fornece para o sistema para que seja possível realizar o pedido, essas informações incluem: id(usado pelo sistema para identificar o cliente), nome, telefone, email, cpf e endereço. 
 
-_**Pedido**_
-* **id** - identificação do pedido;	
-* **preco** - preco do pedido;
-* **data** - data em que o pedido foi realizado;
-* **hora** - horário que o pedido foi realizado;
+* **Pedido**: A classe Pedido contém todas as informações sobre o pedido que o cliente realizou, sendo elas: o código do pedido (id), o preço gasto pelo cliente, juntamente com a data e hora em que o pedido foi realizado, o estado do pedido, por meio deste é possível identificar como está o andamento do preparo ou da entrega do pedido, além também da avaliação que o cliente irá realizar a respeito do pedido.
 
-_**ItemPedido**_
-* **quantidade** - a quantidade de um mesmo produto;
+* **ItemPedido**: A classe Item Pedido contém especificações a respeito da quantidade que determinado item foi pedido pelo cliente
 
-_**Produto**_
-* **nome** - nome do produto pedido pelo cliente;
-* **descricao** - descricao do produto pedido pelo cliente;
-* **precoUnitario** - preco do produto;
-* **desconto** - quantidade que será descontada do precoUnitario caso haja alguma promoção;
+* **Produto**: A classe Produto contém informações sobre os diferentes produtos que o cliente pediu, sendo elas: nome do produto, uma breve descrição do mesmo, seu preço unitário e em caso de promoções, possui também o desconto 
 
-_**Pagamento**_
-* metodoPagamento - forma como o cliente irá realizar o pagamento;
+* **Pagamento**: A classe Pagamento guarda a informação sobre o método de pagamento que o cliente selecionou na hora de fazer sua compra.
 
-_**Pizzaria**_
-* **id** - identificador para a pizzaria;
-* **telefone** - telefone da pizzaria;
-* **endereço** - endereço da pizzaria (de onde o entregador sairá com os pedidos);
+* **Pizzaria**: A classe Pizzaria contém informações a respeito da mesma que tanto o sistema quanto o cliente podem vir a necessitar, entre elas estão: id, telefone e endereço.
 
-_**Entregador**_
-* **id** - identificador para o entregador;
-* **idCliente** - identifica um cliente específico para ter informações sobre onde o pedido deve ser entregue;
-* **idPedido** - identifica um pedido específico, que será entregue para o cliente que possui idCliente;
-
-_**Sistema**_ 
-* **idCliente** - identifica um cliente específico;
-* **idPizzaria** - identifica a pizzaria que faz parte;
-* **idEntregador** - identifica um entregador específico;
-
-
-
+* **Entregador**: A classe Entregador possui informações a respeito do funcionário que vai entregar o pedido, como id e localização, além de informações a respeito do próprio pedido, como o id do pedido, o id de quem vai receber o pedido (cliente) e uma avaliação feita pelo cliente a respeito do entregador e da entrega.
