@@ -69,7 +69,7 @@ Fluxo de Eventos Alternativo | 2. Pizza não chegou ao destino em menos de 1 hor
 -| 2.2.1.2 Sistema cancela o pedido e atualiza o estado do pedido para “Pedido cancelado”.
 -| 2.2.2 Cliente opta por esperar a entrega
 -| 2.2.2.1 Sistema segue para o passo 3
--| 4. Uma das partes não confirmou a entrega da pizza.
+Fluxo de Exceção | 4. Uma das partes não confirmou a entrega da pizza.
 -| 4.1 Sistema verifica qual usuário não confirmou a entrega.
 -| 4.2. A parte que não confirmou recebe uma notificação que o pedido foi entregue, pedindo novamente a confirmação. 
 -| 4.3 Se há uma resposta de que a pizza não foi entregue, o sistema encaminha o contato da pizzaria a parte que não confirmou, para que esta contate o suporte.
