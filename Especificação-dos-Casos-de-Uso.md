@@ -25,11 +25,15 @@ Fluxo de Eventos Alternativo | 6. Dados inválidos ou não informados pelo clie
 -| 8. Para o caso do pagamento ser juntamente da entrega
 -| 8.1 Sistema adiciona o estado “Aguardando Pagamento” ao pedido que indica que o entregador deverá receber o pagamento no momento da entrega
 -| 8.2 Sistema segue para o passo 9
-Fluxo de Exceção | 1. Cliente selecionou uma opção que está indisponível ou que não podem atender as quantidades exigidas pelo cliente
--| 1.2 Sistema destaca os itens que não estão dísponiveis e mostra algumas sugestões que podem 
+Fluxo de Exceção | 2. Pedido contém um ou mais itens indisponíveis ou que não podem atender as quantidades exigidas pelo cliente
+-| 2.2 Sistema destaca os itens que não estão dísponiveis e mostra algumas sugestões que podem substituí-los
+-| 2.3 Cliente seleciona se deseja substituir os itens por outros que estejam disponíveis ou se deseja removê-los do pedido
+-| 2.4 Sistema faz as devidas adaptações ao pedido do cliente
+-| 2.5 Sistema volta ao passo 2 e verifica se não existem outros itens gerando conflitos
 -| 6. Dados do cliente cadastrado já estão vinculados a um pedido que deve ser pago
 -| 6.1 Sistema então mostra o pedido que ainda não foi pago e pergunta ao cliente se deseja continuar o pagamento do mesmo ou se deseja substituí-lo pelo atual
--| 6.2 Cliente seleciona a opção que achar mais conveniente e segue para o pagamento do pedido escolhido
+-| 6.2 Cliente seleciona a opção que achar mais conveniente
+-| 6.3 Sistema continua do passo 7
 -| 7. Cliente seleciona um método de pagamento indisponível naquele momento
 -| 7.1 Sistema evidencia a marcação do cliente e solicita para que ele selecione uma opção válida
 -| 7.2 Sistema volta novamente para o passo 7
