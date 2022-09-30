@@ -21,7 +21,8 @@ Fluxo de Eventos | 1. Cliente seleciona aquilo que deseja pedir
 -| 9. Sistema atualiza o estado do cliente para “Pedido realizado” e encaminha o pedido para a pizzaria
 Fluxo de Eventos Alternativo | 6. Dados inválidos ou não informados pelo cliente   
 -| 6.1 Sistema evidencia os campos no formulário que foram escritos incorretamente ou deixados em branco e solicita que o cliente responda corretamente
--| 6.2 Sistema continua do passo 5
+-| 6.2 Cliente preenche os campos destacados
+-| 6.3 Sistema volta ao passo 6
 -| 8. Para o caso do pagamento ser juntamente da entrega
 -| 8.1 Sistema adiciona o estado “Aguardando Pagamento” ao pedido que indica que o entregador deverá receber o pagamento no momento da entrega
 -| 8.2 Sistema segue para o passo 9
