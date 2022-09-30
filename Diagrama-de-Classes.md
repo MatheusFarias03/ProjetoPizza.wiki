@@ -6,9 +6,11 @@
 
 * **Pedido**: A classe Pedido contém todas as informações sobre o pedido que o cliente realizou, sendo elas: o código do pedido (id), o preço gasto pelo cliente, juntamente com a data e hora em que o pedido foi realizado, o estado do pedido, por meio deste é possível identificar como está o andamento do preparo ou da entrega do pedido, além também da avaliação que o cliente irá realizar a respeito do pedido.
 
-* **ItemPedido**: A classe Item Pedido contém especificações a respeito da quantidade que determinado item foi pedido pelo cliente
+* **ItemPedido**: A classe ItemPedido contém especificações a respeito da quantidade que determinado item foi pedido pelo cliente.
+* **Individual** e **Combo**: As classes Individual e Combo são filhas da classe ItemPedido e indicam se o item é vendido separadamente ou em conjunto com outros itens.
 
-* **Produto**: A classe Produto contém informações sobre os diferentes produtos que o cliente pediu, sendo elas: nome do produto, uma breve descrição do mesmo, seu preço unitário e em caso de promoções, possui também o desconto 
+* **Produto**: A classe Produto contém informações sobre os diferentes produtos que o cliente pediu, sendo elas: nome do produto, uma breve descrição do mesmo, seu preço unitário e em caso de promoções, possui também o desconto .
+* **Pizza**, **Bebida** e **Sobremesa**: As classes Pizza, Bebida e Sobremesa são filhas da classe Produto e contém a categoria do produto, facilitando sua diferenciação no cardápio.
 
 * **Pagamento**: A classe Pagamento guarda a informação sobre o método de pagamento que o cliente selecionou na hora de fazer sua compra.
 
