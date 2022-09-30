@@ -77,6 +77,7 @@ Fluxo de Exceção | 2. Pizza não chegou ao destino em menos de 1 hora
 -| 4.1 Sistema verifica qual usuário não confirmou a entrega.
 -| 4.2. A parte que não confirmou recebe uma notificação que o pedido foi entregue, pedindo novamente a confirmação. 
 -| 4.3 Se há uma resposta de que a pizza não foi entregue, o sistema encaminha o contato da pizzaria a parte que não confirmou, para que esta contate o suporte.
+-| 4.4 Se há a confirmação da parte faltante, segue para o passo 5.
 Ponto de Inclusão | Não há
 Ponto de Extensão | Não há
 
