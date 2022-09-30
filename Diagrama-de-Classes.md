@@ -1,4 +1,4 @@
-![Diagrama de Classe](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/DiagramaClasse(2).jpg)
+![Diagrama de Classe](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/DiagramaClasse(3).png?raw=true)
 
 # Dicionário do Diagrama de Classes:
 
