@@ -62,11 +62,7 @@ Fluxo de Eventos | 1. Enquanto a pizza não for entregue, o sistema atualiza as 
 -| 3. Uma mensagem de confirmação de entrega é mostrada para o cliente e para o entregador.
 -| 4. Tanto o entregador quanto o cliente confirmam para o sistema que a pizza foi entregue. 
 -| 5. Por fim, o sistema atualiza o estado do pedido para “Pedido entregue”.
-Fluxo de Eventos Alternativo | 2. Cliente opta por cancelar o pedido no meio da entrega.
--| 2.1 O sistema alerta na tela do cliente que, com esta opção, o cliente não receberá o reembolso do pedido e ficará registrado no sistema que ele realizou um pedido e cancelou enquanto o entregador estava a caminho.
--| 2.2 Uma mesagem de "pedido cancelado com sucesso" é exibida na tela do cliente.
--| 2.3 O entregador é alertado no seu dispositivo que a etrega foi cancelada e ele deve voltar para a pizzaria.
-Fluxo de Exceção | 2. Pizza não chegou ao destino em menos de 1 hora
+Fluxo de Eventos Alternativo | 2. Pizza não chegou ao destino em menos de 1 hora
 -| 2.1 O sistema informa ao cliente e à pizzaria o tempo decorrido e pergunta ao cliente se deseja cancelar a entrega.
 -| 2.2.1 Cliente deseja cancelar a entrega
 -| 2.2.1.1 O sistema informa à pizzaria e ao próprio cliente que a entrega foi cancelada e efetuará um reembolso ao cliente se o pagamento tiver sido realizado;
