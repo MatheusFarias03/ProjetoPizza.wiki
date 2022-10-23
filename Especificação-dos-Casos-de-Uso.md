@@ -17,7 +17,8 @@ Fluxo de Eventos | 1. Cliente busca por opções e seleciona aquilo que deseja p
 -| 5. Cliente preenche com as informações da conta
 -| 6. Sistema valida as informações e exibe na tela os métodos de pagamento (dinheiro, cartão de crédito ou pix)
 -| 7. Cliente seleciona o método de pagamento
--| 8. Sistema atualiza o estado do cliente para “Pedido realizado” e encaminha o pedido para a pizzaria
+-| 8. Sistema pergunta ao cliente se o endereço cadastrado é o correto para o envio do pedido
+-| 9. Sistema atualiza o estado do cliente para “Pedido realizado”
 Fluxo de Eventos Alternativo | 4. Cliente não possui uma conta cadastrada
 -| 4.1 Sistema pede para que o cliente preencha um formulário com informações como: nome, número de telefone, endereço para entrega e e-mail
 -| 4.2 Cliente preenche o formulário
@@ -35,6 +36,11 @@ Fluxo de Eventos Alternativo | 4. Cliente não possui uma conta cadastrada
 -| 7.3.1 Sistema exibe na tela um QR code juntamente com uma chave para o caso de o cliente preferir copiá-la
 -| 7.3.2 Cliente efetua o pagamento
 -| 7.3.3 Sistema segue para o passo 8
+-| 8. Endereço cadastrado não é o correto
+-| 8.1 Sistema exibe todas as informações da conta do cliente
+-| 8.2 Cliente altera o endereço para entrega
+-| 8.3 Sistema atualiza o endereço da conta
+-| 8.4 Sistema volta ao passo 8
 Fluxo de Exceção | 2. Pedido contém um ou mais itens indisponíveis ou que não podem atender as quantidades exigidas pelo cliente
 -| 2.2 Sistema destaca os itens que não estão dísponiveis e mostra algumas sugestões que podem substituí-los
 -| 2.3 Cliente seleciona se deseja substituir os itens por outros que estejam disponíveis ou se deseja removê-los do pedido
