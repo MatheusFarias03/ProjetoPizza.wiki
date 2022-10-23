@@ -15,7 +15,7 @@ Fluxo de Eventos | 1. Cliente busca por opções e seleciona aquilo que deseja p
 -| 3. Cliente pode então adicionar novos itens (repetindo itens 1 e 2), ou avançar para o pagamento 
 -| 4. Sistema solicita dados para login do cliente
 -| 5. Cliente preenche com as informações da conta
--| 6. Sistema valida as informações e exibe na tela os métodos de pagamento 
+-| 6. Sistema valida as informações e exibe na tela os métodos de pagamento (dinheiro, cartão de crédito ou pix)
 -| 7. Cliente seleciona o método de pagamento
 -| 8. Sistema atualiza o estado do cliente para “Pedido realizado” e encaminha o pedido para a pizzaria
 Fluxo de Eventos Alternativo | 4. Cliente não possui uma conta cadastrada
