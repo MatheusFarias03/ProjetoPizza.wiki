@@ -10,7 +10,7 @@ Ator(es) | Cliente (principal), Pizzaria (secundário)
 Sumário | Permitir que o cliente realize um pedido para a pizzaria
 Pré-Condição | Sistema da pizzaria mostrando o cardápio de opções para o cliente
 Pós-Condição | Pedido computado pelo sistema e recebido pela pizzaria
-Fluxo de Eventos | 1. Cliente busca por opções esppecíficas e seleciona aquilo que deseja pedir 
+Fluxo de Eventos | 1. Cliente busca por opções e seleciona aquilo que deseja pedir 
 -| 2. Sistema adiciona o item ao carrinho e mostra para o cliente todos os itens previamente selecionados 
 -| 3. Cliente pode então adicionar novos itens (repetindo itens 1 e 2), ou avançar para o pagamento 
 -| 4. Sistema solicita dados para login do cliente
