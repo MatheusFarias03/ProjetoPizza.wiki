@@ -23,6 +23,6 @@
 
 * **Entregador**: A classe Entregador possui informações a respeito do funcionário que vai entregar o pedido, como id e localização, além de informações a respeito do próprio pedido, como o id do pedido, o id de quem vai receber o pedido (cliente) e uma avaliação feita pelo cliente a respeito do entregador e da entrega.
 
-* **Entrega**: A classe Entrga contém o código da entrega juntamente com o estado que indica se a entrega foi realizada, ou está a caminho.
+* **Entrega**: A classe Entrega contém o código da entrega juntamente com o estado que indica se a entrega foi realizada, ou está a caminho.
 
 * **Avaliação**: A classe Avaliação possui a nota dada pelo cliente juntamente com uma descrição que seriam comentários bons ou ruins do cliente a respeito da entrega.
