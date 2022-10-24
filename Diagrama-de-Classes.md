@@ -12,7 +12,9 @@
 * **Produto**: A classe Produto contém informações sobre os diferentes produtos que o cliente pediu, sendo elas: nome do produto, uma breve descrição do mesmo, seu preço unitário e em caso de promoções, possui também o desconto .
 * **Pizza**, **Bebida** e **Sobremesa**: As classes Pizza, Bebida e Sobremesa são filhas da classe Produto e contém a categoria do produto, facilitando sua diferenciação no cardápio.
 
-* **Pagamento**: A classe Pagamento guarda a informação sobre o método de pagamento que o cliente selecionou na hora de fazer sua compra.
+* **MetodoPagamento**: A classe MetodoPagamento guarda a informação sobre o método de pagamento que o cliente selecionou na hora de fazer sua compra.
+
+* **Pagamento**: A classe Pagamento armazena informações como valor pego, data e hora do pagamento
 
 * **Pizzaria**: A classe Pizzaria contém informações a respeito da mesma que tanto o sistema quanto o cliente podem vir a necessitar, entre elas estão: id, telefone e endereço.
 
