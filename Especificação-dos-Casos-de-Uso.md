@@ -19,7 +19,7 @@ Fluxo de Eventos | 1. Cliente busca por opções e seleciona aquilo que deseja p
 -| 7. Cliente seleciona o método de pagamento
 -| 8. Sistema pergunta ao cliente se o endereço cadastrado é o correto para o envio do pedido
 -| 9. Cliente confirma que o endereço está correto
--| 10. Sistema atualiza o estado do cliente para “Pedido realizado”
+-| 10. Sistema mostra a mensagem “Pedido realizado”
 Fluxo de Eventos Alternativo | 4. Cliente não possui uma conta cadastrada
 -| 4.1 Sistema pede para que o cliente preencha um formulário com informações como: nome, número de telefone, endereço para entrega e e-mail
 -| 4.2 Cliente preenche o formulário
