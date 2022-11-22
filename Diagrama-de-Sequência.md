@@ -1,5 +1,5 @@
 # Realizar Pedido
-![Diagrama de Sequência Realizar Pedido](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/diagramaSequenciaAtualizadoRealizarPedido.png)
+![Diagrama de Sequência Realizar Pedido](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/DiagramaSequenciaRealizarPedidoAtualizado2.png)
 
 # Realizar Entrega
 ![Diagrama de Sequência Realizar Entrega](https://github.com/MatheusFarias03/ProjetoPizza/blob/main/DiagramaSequenciaRealizarEntrega(1).jpg)
